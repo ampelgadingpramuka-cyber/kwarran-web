@@ -1,0 +1,195 @@
+@import "tailwindcss";
+
+:root {
+  --background: #302312;
+  --foreground: #f6ead4;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: Arial, Helvetica, sans-serif;
+  --font-mono: monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+  background: var(--background);
+  color: var(--foreground);
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+main,
+section {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* =========================
+   SWIPER GLOBAL FIX
+========================= */
+
+.swiper {
+  width: 100%;
+  max-width: 100%;
+  overflow: hidden;
+}
+
+.swiper-wrapper {
+  max-width: 100%;
+}
+
+.swiper-slide {
+  width: 100%;
+  max-width: 100%;
+  overflow: hidden;
+}
+
+/* =========================
+   HOME SWIPER
+========================= */
+
+.kwarran-home-swiper {
+  overflow: hidden;
+  --swiper-theme-color: #d19a48 !important;
+  --swiper-navigation-color: #fff2df !important;
+  --swiper-pagination-color: #d19a48 !important;
+}
+
+.kwarran-home-swiper .swiper-button-next,
+.kwarran-home-swiper .swiper-button-prev {
+  width: 48px !important;
+  height: 48px !important;
+  border-radius: 999px !important;
+  background: rgba(138, 100, 47, 0.88) !important;
+  color: #fff2df !important;
+  border: 1px solid rgba(239, 207, 151, 0.28) !important;
+  box-shadow: 0 16px 35px rgba(0, 0, 0, 0.34) !important;
+  backdrop-filter: blur(10px);
+  transition: 0.25s ease;
+}
+
+.kwarran-home-swiper .swiper-button-next:hover,
+.kwarran-home-swiper .swiper-button-prev:hover {
+  background: rgba(168, 121, 59, 0.98) !important;
+  color: #ffffff !important;
+  transform: scale(1.05);
+}
+
+.kwarran-home-swiper .swiper-button-next::after,
+.kwarran-home-swiper .swiper-button-prev::after {
+  color: #fff2df !important;
+  font-size: 17px !important;
+  font-weight: 900 !important;
+}
+
+.kwarran-home-swiper .swiper-button-prev {
+  left: 22px !important;
+}
+
+.kwarran-home-swiper .swiper-button-next {
+  right: 22px !important;
+}
+
+.kwarran-home-swiper .swiper-pagination {
+  bottom: 32px !important;
+}
+
+.kwarran-home-swiper .swiper-pagination-bullet {
+  width: 19px !important;
+  height: 5px !important;
+  border-radius: 999px !important;
+  background: rgba(232, 214, 184, 0.55) !important;
+  opacity: 1 !important;
+  transition: 0.3s ease;
+}
+
+.kwarran-home-swiper .swiper-pagination-bullet-active {
+  width: 42px !important;
+  background: #d19a48 !important;
+}
+
+/* =========================
+   POST AGENDA MOBILE SWIPER
+========================= */
+
+.post-mobile-swiper,
+.agenda-mobile-swiper {
+  padding-bottom: 38px !important;
+  overflow: visible !important;
+  --swiper-theme-color: #d49a47 !important;
+  --swiper-pagination-color: #d49a47 !important;
+}
+
+.post-mobile-swiper .swiper-pagination,
+.agenda-mobile-swiper .swiper-pagination {
+  bottom: 0 !important;
+}
+
+.post-mobile-swiper .swiper-pagination-bullet,
+.agenda-mobile-swiper .swiper-pagination-bullet {
+  width: 18px !important;
+  height: 4px !important;
+  border-radius: 999px !important;
+  background: rgba(232, 214, 184, 0.45) !important;
+  opacity: 1 !important;
+  transition: 0.3s ease;
+}
+
+.post-mobile-swiper .swiper-pagination-bullet-active,
+.agenda-mobile-swiper .swiper-pagination-bullet-active {
+  width: 36px !important;
+  background: #d49a47 !important;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+  .kwarran-home-swiper .swiper-button-next,
+  .kwarran-home-swiper .swiper-button-prev {
+    display: none !important;
+  }
+
+  .kwarran-home-swiper .swiper-pagination {
+    bottom: 24px !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .kwarran-home-swiper {
+    height: 390px !important;
+  }
+
+  .kwarran-home-swiper .swiper-pagination {
+    bottom: 20px !important;
+  }
+
+  .kwarran-home-swiper .swiper-pagination-bullet {
+    width: 16px !important;
+    height: 4px !important;
+  }
+
+  .kwarran-home-swiper .swiper-pagination-bullet-active {
+    width: 34px !important;
+  }
+}
